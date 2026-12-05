@@ -138,6 +138,10 @@ This project is an RSS Aggregator that enables users to follow and keep up with 
 - **Payment:** Users can make payments through Stripe and request refunds.
 - **Webhooks:** Stripe webhooks are used to validate and process payment events.
 
+## Daily briefing
+
+`GET /v1/briefing` returns an authenticated user's recent posts grouped by feed and summarized over the last 24 hours. The summarizer is injectable; this release uses an extractive fallback that takes the first sentence from each post. A failed summarizer group falls back independently and is marked `degraded`.
+
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.

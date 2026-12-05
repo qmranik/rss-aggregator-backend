@@ -107,6 +107,7 @@ func main() {
 
 	// Post Routes
 	v1Router.Get("/posts", authenticator.MiddlewareAuth(apiCfg.HandlerPostsGet))
+	v1Router.Get("/briefing", authenticator.MiddlewareAuth(apiCfg.HandlerBriefingGet))
 
 	// Payment Routes
 	v1Router.Post("/create-payment-intent", authenticator.MiddlewareAuth(paymentHandler.CreatePaymentIntent))
